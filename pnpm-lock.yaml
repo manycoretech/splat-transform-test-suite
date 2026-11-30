@@ -186,40 +186,40 @@ importers:
   .:
     dependencies:
       '@manycore/aholo-splat-transform':
-        specifier: 2.5.2
-        version: 2.5.2
+        specifier: 2.6.0
+        version: 2.6.0
 
 packages:
 
-  '@manycore/aholo-splat-transform-darwin-arm64@2.5.2':
-    resolution: {integrity: sha512-feP3ExeLCl0GwiqWlvpPW6SvR2+BVZM33m8nkbbe4dT3b/g6tbs5qCL4MtbsCSveNjKko5iDSgaMEt2IKk7Xjw==}
+  '@manycore/aholo-splat-transform-darwin-arm64@2.6.0':
+    resolution: {integrity: sha512-0bQ4y34v8zSqgYNRLU8uN+f53WPmccXxQB4USmazE0CkY8fpaWvRFKHONQlpJ71gOSZjhg1XN7nkh0IdRKpgAA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@manycore/aholo-splat-transform-linux-arm64-gnu@2.5.2':
-    resolution: {integrity: sha512-v2xnLu16xR3CmUmkJNfod90moQbiE21nRaLLbO9DdwifHbYrxchXps5b53cjjZv79qH35yCnkSgnRYo2UK76xg==}
+  '@manycore/aholo-splat-transform-linux-arm64-gnu@2.6.0':
+    resolution: {integrity: sha512-F6uVuonlwG9EHT4jH5U0G9P9COl9czAVq6QTy1mKwzdqaLMuSXGOplY/eYus3Do/vxQTus5SSPaDbAySZfy5OQ==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@manycore/aholo-splat-transform-linux-x64-gnu@2.5.2':
-    resolution: {integrity: sha512-l/q/HzR4RQLkgSq4x/RAv9xbkaalDYuX+gVtJoBvuXObUEdWjSokMVpuXfbKRkIyFYwDikmOwb7+IqUbemTqlQ==}
+  '@manycore/aholo-splat-transform-linux-x64-gnu@2.6.0':
+    resolution: {integrity: sha512-EOL0xDRtshgnRvyGRQRXNEwUz0ObXi88OCx4xhVUg4e6UR3n4K8chs+/EImVX4q/Ews6TJ1I3pgWchvcq9Bnhg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@manycore/aholo-splat-transform-win32-arm64-msvc@2.5.2':
-    resolution: {integrity: sha512-qPZmMvVRpFvpvD/hcw8vcYOMfQIq3a6VWAyOa63W0n6sxdYFCAulYAHVf1LYYaDDASC6cjhnGvdXf4Tgfo3d2A==}
+  '@manycore/aholo-splat-transform-win32-arm64-msvc@2.6.0':
+    resolution: {integrity: sha512-yBzTEzuX8wWHdyvrycYIoTaEY3rnKHIW9nSbtfDTpdzVymbn5gdCi5fW+VkKMHtlX2nnuyrVTo4X1QglEcgYog==}
     cpu: [arm64]
     os: [win32]
 
-  '@manycore/aholo-splat-transform-win32-x64-msvc@2.5.2':
-    resolution: {integrity: sha512-zGLohEsgDKGixRFAX20gMYVmKvibW/tOm+78gF+PZcA1XdrJfjak3u8YVPpg3CxpSIiyAh9dxeon28Q3rcZB+g==}
+  '@manycore/aholo-splat-transform-win32-x64-msvc@2.6.0':
+    resolution: {integrity: sha512-ttcE27yOXYwWfYbFZgqk6SuNbpHkMg4U+4N2903wSP2+Oc6ZqDnk7ctJPKaBxuLmnZKcBAMr0hU0vFsPN2LqHA==}
     cpu: [x64]
     os: [win32]
 
-  '@manycore/aholo-splat-transform@2.5.2':
-    resolution: {integrity: sha512-7VKI4B9xB2BG4ENos0VhDNqa8IIRM4Y0+DcM5MvjRRXqIt9vUj0t31VkF6Cq6p8LpY3wDSDRhOMkD3TpA9++Nw==}
+  '@manycore/aholo-splat-transform@2.6.0':
+    resolution: {integrity: sha512-SdXBAZHIekVt0Pj6jmGCQwDXsnizmomGalPoD2HsGAwP7i0HVnMPz6THQHn9lQdRog8pwoRxYB7NAckd1URoTg==}
     engines: {node: '>= 22.22.1'}
     hasBin: true
 
@@ -280,30 +280,30 @@ packages:
 
 snapshots:
 
-  '@manycore/aholo-splat-transform-darwin-arm64@2.5.2':
+  '@manycore/aholo-splat-transform-darwin-arm64@2.6.0':
     optional: true
 
-  '@manycore/aholo-splat-transform-linux-arm64-gnu@2.5.2':
+  '@manycore/aholo-splat-transform-linux-arm64-gnu@2.6.0':
     optional: true
 
-  '@manycore/aholo-splat-transform-linux-x64-gnu@2.5.2':
+  '@manycore/aholo-splat-transform-linux-x64-gnu@2.6.0':
     optional: true
 
-  '@manycore/aholo-splat-transform-win32-arm64-msvc@2.5.2':
+  '@manycore/aholo-splat-transform-win32-arm64-msvc@2.6.0':
     optional: true
 
-  '@manycore/aholo-splat-transform-win32-x64-msvc@2.5.2':
+  '@manycore/aholo-splat-transform-win32-x64-msvc@2.6.0':
     optional: true
 
-  '@manycore/aholo-splat-transform@2.5.2':
+  '@manycore/aholo-splat-transform@2.6.0':
     dependencies:
       yargs: 18.2.0
     optionalDependencies:
-      '@manycore/aholo-splat-transform-darwin-arm64': 2.5.2
-      '@manycore/aholo-splat-transform-linux-arm64-gnu': 2.5.2
-      '@manycore/aholo-splat-transform-linux-x64-gnu': 2.5.2
-      '@manycore/aholo-splat-transform-win32-arm64-msvc': 2.5.2
-      '@manycore/aholo-splat-transform-win32-x64-msvc': 2.5.2
+      '@manycore/aholo-splat-transform-darwin-arm64': 2.6.0
+      '@manycore/aholo-splat-transform-linux-arm64-gnu': 2.6.0
+      '@manycore/aholo-splat-transform-linux-x64-gnu': 2.6.0
+      '@manycore/aholo-splat-transform-win32-arm64-msvc': 2.6.0
+      '@manycore/aholo-splat-transform-win32-x64-msvc': 2.6.0
 
   ansi-regex@6.3.0: {}
 
